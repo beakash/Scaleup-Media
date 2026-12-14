@@ -6,7 +6,7 @@ A responsive, single-page business website for ScaleUp Media, Katihar, Bihar.
 1. Extract the ZIP file.
 2. Open `index.html` in a modern browser.
 
-<details>
+<!--
 ## Before publishing
 - Add your confirmed business phone number and social media profile links.
 - Replace or supplement the illustrative hero artwork with your own portfolio photos.
@@ -15,4 +15,4 @@ A responsive, single-page business website for ScaleUp Media, Katihar, Bihar.
 
 ## Files
 - `index.html` — complete website (HTML, CSS and JavaScript).
-</details>
+-->
